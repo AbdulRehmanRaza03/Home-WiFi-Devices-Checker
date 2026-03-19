@@ -1,0 +1,5 @@
+scapy
+prettytable
+requests
+streamlit
+pandas
